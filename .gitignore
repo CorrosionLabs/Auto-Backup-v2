@@ -9,3 +9,6 @@ Generar arbol de archivos.bat
 __pycache__/
 *.pyc
 desktop.ini
+build
+spec
+dist
